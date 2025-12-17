@@ -1,0 +1,210 @@
+/* ==========================================================
+   RESPONSIVE WEBSITE STYLES
+   ========================================================== */
+
+/* Tablet Adjustments */
+@media (max-width: 1024px) {
+  .user-card {
+    height: 35vh;
+    padding: 15px;
+    margin: 8px;
+  }
+  .user-chart {
+    gap: 15px;
+    justify-content: center;
+  }
+  .users-text {
+    font-size: 14px;
+  }
+  .users-total {
+    font-size: 48px;
+  }
+  .orderResult {
+    height: 35vh;
+  }
+  .orders-text {
+    font-size: 14px;
+  }
+  .orders-total {
+    font-size: 48px;
+  }
+}
+
+/* Phone Adjustments (Where the Hamburger Appears) */
+@media (max-width: 768px) {
+  .modal-content {
+    width: 90%;
+    padding: 16px;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  aside {
+    left: -220px; /* Hide to the left */
+  }
+
+  aside.active {
+    left: 0;
+  }
+
+  main {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  /* --- EXISTING MOBILE CARD STYLES BELOW --- */
+  .user-card {
+    height: auto;
+    min-height: 200px;
+    padding: 10px;
+    margin: 5px;
+  }
+
+  .users-total-container {
+    top: 0;
+    transform: none;
+    margin: 10px 0;
+  }
+  .users-text {
+    font-size: 12px;
+  }
+  .users-total {
+    font-size: 40px;
+  }
+
+  .login-result-container {
+    height: 18vh;
+    width: 18vh;
+  }
+  .orderResult {
+    height: auto;
+    min-height: 200px;
+    padding: 10px;
+    margin: 5px;
+  }
+  .orders-container {
+    height: 18vh;
+    width: 18vh;
+    padding: 10px;
+  }
+  .orders-total-container {
+    margin: 10px 0;
+  }
+  .orders-text {
+    font-size: 12px;
+  }
+  .orders-total {
+    font-size: 40px;
+  }
+  .chart-controls button {
+    padding: 6px 10px;  /* smaller padding */
+    font-size: 14px;    /* smaller text */
+  }
+   #orderModal .modal-content {
+    width: 90%;
+    padding: 20px;
+  }
+
+  #orderModal h3 {
+    font-size: 20px;
+  }
+
+  #orderModal .modal-table th,
+  #orderModal .modal-table td {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  #orderModal .order-summary {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 480px) {
+  .modal-content {
+    width: 95%;
+    padding: 14px;
+  }
+
+  h3 {
+    font-size: 1.2rem;
+  }
+
+  .modal-actions {
+    flex-direction: column; /* stack buttons vertically */
+  }
+
+  .modal-actions button {
+    width: 100%;
+  }
+
+  #preview {
+    width: 120px;
+  }
+
+  .user-chart {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .login-result-container {
+    height: 12vh;
+    width: 12vh;
+  }
+  .orders-container {
+    height: 12vh;
+    width: 12vh;
+  }
+  .user-card {
+    padding: 8px;
+    margin: 3px;
+  }
+  .users-text {
+    font-size: 11px;
+  }
+  .users-total {
+    font-size: 28px;
+  }
+  .orderResult {
+    padding: 8px;
+    margin: 3px;
+    min-height: 150px;
+  }
+  .orders-text {
+    font-size: 11px;
+  }
+  .orders-total {
+    font-size: 28px;
+  }
+  .chart-controls {
+    justify-content: center; /* center buttons on very small screens */
+  }
+  .chart-controls button {
+    padding: 5px 8px;
+    font-size: 12px;
+    flex: 1 1 auto;  /* allow buttons to stretch if needed */
+  }
+  #orderModal .modal-content {
+    width: 95%;
+    padding: 16px;
+  }
+
+  #orderModal h3 {
+    font-size: 18px;
+  }
+
+  #orderModal .modal-table th,
+  #orderModal .modal-table td {
+    font-size: 11px;
+    padding: 6px;
+  }
+
+  #closeOrderModal {
+    width: 100%;
+    padding: 12px;
+  }
+}

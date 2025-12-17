@@ -1,0 +1,370 @@
+/* ====== Reset & Base ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #eaeaea;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* ====== Header ====== */
+.header {
+  background: linear-gradient(to right, #4c1130da, #741b47da);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  flex-wrap: wrap;
+}
+
+.header {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.title-header {
+  font-size: 24px; /* Default Desktop Size */
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.logo img {
+  height: 5rem;
+  width: 6.5rem;
+}
+
+.header .nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.header .nav a:hover {
+  color: #e7c0d1;
+}
+
+/* ====== My Information Container ====== */
+.info-container {
+  flex: 1;
+  width: 95%;
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.info-container h1 {
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #741b47;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.info-container p {
+  display: block;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+.info-container label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+}
+
+.info-container input,
+.info-container select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border 0.2s ease;
+}
+
+.info-container input:focus {
+  border-color: #6e8e6b;
+  outline: none;
+}
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.back-btn {
+  background: #a64d79;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  flex: 1;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+  background: #e7c0d1;
+  color: #741b47;
+}
+/* ====== Change Password Section ====== */
+.password-wrapper {
+  margin-bottom: 20px;
+}
+
+.password-row {
+  display: flex;
+  align-items: center; /* vertically center everything */
+  gap: 10px; /* space between label, input, button */
+  flex-wrap: wrap; /* allow wrapping on small screens */
+}
+
+.password-row label {
+  white-space: nowrap; /* keep "Password:" on one line */
+}
+
+.password-row input,
+.change-pass-btn {
+  height: 36px; /* same height for both input and button */
+  box-sizing: border-box;
+}
+
+.password-row input {
+  flex: 1 1 150px; /* input grows but has a minimum width */
+  max-width: 200px;
+  padding: 0 10px; /* padding inside input */
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #f4f4f4; /* matches readonly style */
+  color: #777;
+}
+
+.change-pass-btn {
+  padding: 0 12px; /* horizontal padding only, height is fixed */
+  background: #a64d79;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-top: -18px; /* slight adjustment to align with input */
+}
+
+.change-pass-btn:hover {
+  background: #ead1dc;
+  color: #741b47;
+  transform: translateY(-2px);
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 450px;
+  text-align: left;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.modal-content p {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.modal-buttons button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #a64d79;
+  color: #fff;
+  font-size: 14px;
+}
+
+.modal-buttons button:hover {
+  background: #e7c0d1;
+  color: #741b47;
+  transform: translateY(-2px);
+}
+#modalCancelBtn {
+  background: rgb(189, 42, 42);
+  color: #fff4f4;
+}
+#modalCancelBtn:hover {
+  background: rgb(189, 42, 42);
+  color: #fff4f4;
+}
+/* Responsive: stack nicely on small screens */
+@media (max-width: 480px) {
+  .password-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .password-row input,
+  .change-pass-btn {
+    width: 100%;
+  }
+}
+
+/* ====== Popup Message ====== */
+.popup-message {
+  position: fixed;
+  top: 80px; /* adjust this if you want it higher/lower */
+  left: 50%;
+  transform: translateX(-50%) scale(0.9);
+  background-color: rgba(76, 175, 80, 0.95);
+  color: white;
+  padding: 14px 24px;
+  border-radius: 10px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  z-index: 10000;
+  font-size: 16px;
+  text-align: center;
+  min-width: 250px;
+}
+
+.popup-message.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) scale(1);
+}
+
+/* === HAMBURGER MENU === */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: white;
+  border-radius: 2px;
+  transition: 0.3s ease;
+}
+
+/* Animate hamburger to X */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 6px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -7px);
+}
+
+/* ===== Buttons Styling ===== */
+.button-group {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 25px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Edit / Save Button */
+#editBtn,
+#saveBtn {
+  background: #a64d79;
+  color: #ffffff;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+#editBtn:hover,
+#saveBtn:hover {
+  background: #ead1dc;
+  color: #741b47;
+  transform: translateY(-2px);
+}
+
+/* Disabled input look */
+input:disabled {
+  background-color: #f4f4f4;
+  color: #777;
+}
+
+/* ====== Footer ====== */
+.footer {
+  text-align: center;
+  background: linear-gradient(to right, #4c1130da, #741b47da);
+  color: white;
+  padding: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: auto;
+}
